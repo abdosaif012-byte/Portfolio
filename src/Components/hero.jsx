@@ -6,7 +6,7 @@ import { FaGithub, FaLinkedin, FaFacebook } from "react-icons/fa";
 
 export function HeroSection(){
     return(
-        <div className="hero">
+        <div className="hero" id="hero" >
             <div className="information">
                 <span className="freelance">Available for freelance</span>
                 <h1 className="fullName">I'am Abdoullah Saif,</h1>

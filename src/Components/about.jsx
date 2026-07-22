@@ -6,7 +6,7 @@ import person from "../assets/pfp image (1).webp";
 
 export function About(){
     return(
-        <div className="AboutMe">
+        <div className="AboutMe" id="aboutme">
             <div className="person">
                 <img src={person} width={450} height={450} />
             </div>

@@ -3,7 +3,7 @@ import './Style.css'
 
 export function Skills(){
     return(
-        <div className="skills">
+        <div className="skills" id="skills">
             <h1>Skills</h1>
             <div className="skillCard">
             <div className="skill">

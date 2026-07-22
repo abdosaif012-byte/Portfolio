@@ -9,7 +9,7 @@ import TaskManger from "../assets/Virtus - Task Manager.webp";
 
 export function Projects() {
   return (
-    <div className="projects">
+    <div className="projects" id="projects">
       <div className="prjTxt">
         <h1> Projects</h1>
         <p>A showcase of technical complexity and design precision.</p>

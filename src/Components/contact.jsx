@@ -7,12 +7,12 @@ export function Contact() {
   const [status, setStatus] = useState("");
 
   function submitForm(e) {
-    const result = handleContactSubmit(e);
+    const result = ContactSubmit(e);
 
     setStatus(result);
   }
   return (
-    <div className="Contact">
+    <div className="Contact" id="contact" >
       <div className="contactInfo">
         <h2>Let's Connect</h2>
 
@@ -92,7 +92,7 @@ export function Contact() {
           <button id="sendBtn" type="submit">
             Send Message
           </button>
-          <p>{status}</p>
+          <p id="message">{status}</p>
         </form>
       </div>
     </div>

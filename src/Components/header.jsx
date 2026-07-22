@@ -9,16 +9,16 @@ export function Header(){
       <header className="TopNavBar">
        
         <div className="logo">
-            <a href=".hero">
+            <a href="#hero">
                 <img src={logo} alt="Logo" width={240} height={80}/>
             </a>
         </div>
         <div className="navLinks">
-            <a href=".hero" >Home</a>
-            <a href=".AboutMe" >About</a>
-            <a href="#" >Skills</a>
-            <a href="#" >Projects</a>
-            <a href="#" >Contact</a>
+            <a href="#hero" >Home</a>
+            <a href="#aboutme" >About</a>
+            <a href="#skills" >Skills</a>
+            <a href="#projects" >Projects</a>
+            <a href="#contact" >Contact</a>
         </div>
       </header>
     );

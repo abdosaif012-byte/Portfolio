@@ -4,7 +4,7 @@ import './Style.css'
 
 export function Services(){
     return(
-        <div className="services">
+        <div className="services" id="services">
             <h1>Services</h1>
             <p id="slogan">Specialized solutions for high-fidelity digital challenges.</p>
             <div className="cards">
